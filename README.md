@@ -117,6 +117,8 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 | Object | Status | Radius (km) | H | a (AU) | Found | By |
 |---|---|--:|--:|--:|---|---|
 | **2026 ED138** | 🟡 likely | ~585 | 2.89 | 42.9 | 2026-03-04 | Rubin Observatory |
+| **2022 TW58** | 🟡 likely | ~416 | 3.63 | 118.2 | 2022-10-08 | DECam, Cerro Tololo |
+| **2017 HT119** | 🟡 likely | ~412 | 3.65 | 55.1 | 2017-04-21 | Canada-France-Hawaii Telescope, Maunakea |
 | **2026 EE138** | 🟡 likely | ~358 | 3.96 | 71.1 | 2026-03-09 | Rubin Observatory |
 | **2025 NE552** | 🟡 likely | ~302 | 4.33 | 53.5 | 2025-07-04 | Rubin Observatory |
 | **2025 EA16** | 🟡 likely | ~273 | 4.55 | 40.6 | 2025-03-10 | DECam, Cerro Tololo |
@@ -151,7 +153,7 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 </div>
 </details>
 
-<sub>22 objects tracked, 18 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 05 Nov 2026.</sub>
+<sub>24 objects tracked, 18 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 02 Dec 2026.</sub>
 <!-- watchlist:end -->
 
 <p align="center">
