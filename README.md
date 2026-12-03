@@ -116,44 +116,44 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 
 | Object | Status | Radius (km) | H | a (AU) | Found | By |
 |---|---|--:|--:|--:|---|---|
-| **2026 ED138** | 🟡 likely | ~585 | 2.89 | 42.9 | 2026-03-04 | Rubin Observatory |
+| **2026 ED138** | 🟡 likely | ~593 | 2.86 | 42.9 | 2026-03-04 | Rubin Observatory |
 | **2022 TW58** | 🟡 likely | ~416 | 3.63 | 118.2 | 2022-10-08 | DECam, Cerro Tololo |
 | **2017 HT119** | 🟡 likely | ~412 | 3.65 | 55.1 | 2017-04-21 | Canada-France-Hawaii Telescope, Maunakea |
 | **2026 EE138** | 🟡 likely | ~358 | 3.96 | 71.1 | 2026-03-09 | Rubin Observatory |
 | **2025 NE552** | 🟡 likely | ~302 | 4.33 | 53.5 | 2025-07-04 | Rubin Observatory |
 | **2025 EA16** | 🟡 likely | ~273 | 4.55 | 40.6 | 2025-03-10 | DECam, Cerro Tololo |
-| **2025 MZ348** | 🟡 likely | ~258 | 4.67 | 47.8 | 2025-06-30 | Rubin Observatory |
 | **2025 MT387** | 🟡 likely | ~231 | 4.91 | 54.9 | 2025-06-21 | Rubin Observatory |
+| **2025 MZ348** | 🟡 likely | ~223 | 4.99 | 47.8 | 2025-06-30 | Rubin Observatory |
 | **2015 HB195** | 🟡 likely | ~210 | 5.12 | 67.2 | 2015-04-25 | DECam |
-| **2025 MB349** | 🟡 likely | ~201 | 5.21 | 50.2 | 2025-06-21 | Rubin Observatory |
 
 </div>
 
-<details><summary>14 more on the watchlist</summary>
+<details><summary>15 more on the watchlist</summary>
 
 <div align="center">
 
 | Object | Status | Radius (km) | H | a (AU) | Found | By |
 |---|---|--:|--:|--:|---|---|
-| **2025 MD350** | ⚪ watched | ~183 | 5.41 | 61.1 | 2025-06-21 | Rubin Observatory |
+| **2025 MB349** | ⚪ watched | ~187 | 5.37 | 48.6 | 2025-06-21 | Rubin Observatory |
 | **2025 UP145** | ⚪ watched | ~180 | 5.45 | 56.0 | 2025-10-29 | Magellan-Baade Telescope |
-| **2025 NY190** | ⚪ watched | ~180 | 5.45 | 47.7 | 2025-07-02 | Rubin Observatory |
-| **2025 OF345** | ⚪ watched | ~166 | 5.62 | 43.0 | 2025-07-18 | Rubin Observatory |
+| **2025 MD350** | ⚪ watched | ~169 | 5.59 | 61.3 | 2025-06-21 | Rubin Observatory |
+| **2025 NY190** | ⚪ watched | ~168 | 5.6 | 47.7 | 2025-07-02 | Rubin Observatory |
 | **2025 MJ352** | ⚪ watched | ~165 | 5.64 | 46.1 | 2025-06-21 | Rubin Observatory |
-| **2025 NE189** | ⚪ watched | ~157 | 5.75 | 138.5 | 2025-07-02 | Rubin Observatory |
-| **2025 NK190** | ⚪ watched | ~155 | 5.77 | 46.2 | 2025-07-02 | Rubin Observatory |
+| **2025 MK192** | ⚪ watched | ~154 | 5.79 | 55.7 | 2025-06-21 | Rubin Observatory |
 | **2015 HT198** | ⚪ watched | ~153 | 5.8 | 43.5 | 2015-04-18 | DECam, Cerro Tololo |
+| **2025 OF345** | ⚪ watched | ~152 | 5.82 | 43.0 | 2025-07-18 | Rubin Observatory |
 | **2025 NX193** | ⚪ watched | ~152 | 5.82 | 64.4 | 2025-07-01 | Rubin Observatory |
-| **2025 OT342** | ⚪ watched | ~149 | 5.86 | 47.0 | 2025-07-18 | Rubin Observatory |
-| **2025 MA352** | ⚪ watched | ~148 | 5.87 | 52.5 | 2025-06-21 | Rubin Observatory |
-| **2025 MK192** | ⚪ watched | ~147 | 5.89 | 61.6 | 2025-06-21 | Rubin Observatory |
-| **2025 MB350** | ⚪ watched | ~146 | 5.9 | 45.5 | 2025-06-21 | Rubin Observatory |
+| **2025 NE189** | ⚪ watched | ~150 | 5.84 | 138.5 | 2025-07-02 | Rubin Observatory |
+| **2025 NK190** | ⚪ watched | ~142 | 5.96 | 46.1 | 2025-07-02 | Rubin Observatory |
+| **2025 MA352** | ⚪ watched | ~142 | 5.96 | 52.4 | 2025-06-21 | Rubin Observatory |
+| **2025 OT342** | ⚪ watched | ~140 | 5.99 | 47.4 | 2025-07-18 | Rubin Observatory |
+| **2025 MB350** | ⚪ watched | ~134 | 6.09 | 45.5 | 2025-06-21 | Rubin Observatory |
 | **2025 ME352** | ⚪ watched | ~102 | 6.69 | 53.9 | 2025-06-25 | Rubin Observatory |
 
 </div>
 </details>
 
-<sub>24 objects tracked, 18 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 02 Dec 2026.</sub>
+<sub>24 objects tracked, 18 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 03 Dec 2026.</sub>
 <!-- watchlist:end -->
 
 <p align="center">
