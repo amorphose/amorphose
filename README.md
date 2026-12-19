@@ -123,7 +123,9 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 | **2026 EE138** | 🟡 likely | ~358 | 3.96 | 71.1 | 2026-03-09 | Rubin Observatory |
 | **2025 NE552** | 🟡 likely | ~302 | 4.33 | 53.5 | 2025-07-04 | Rubin Observatory |
 | **2025 EA16** | 🟡 likely | ~273 | 4.55 | 40.6 | 2025-03-10 | DECam, Cerro Tololo |
-| **2025 MT387** | 🟡 likely | ~231 | 4.91 | 54.9 | 2025-06-21 | Rubin Observatory |
+| **2025 LK15** | 🟡 likely | ~269 | 4.58 | 43.5 | 2025-06-09 | Rubin Observatory |
+| **2025 VN47** | 🟡 likely | ~268 | 4.59 | 58.9 | 2025-11-15 | Rubin Observatory |
+| **2025 MT387** | 🟡 likely | ~232 | 4.9 | 55.2 | 2025-06-21 | Rubin Observatory |
 | **2025 MZ348** | 🟡 likely | ~223 | 4.99 | 47.8 | 2025-06-30 | Rubin Observatory |
 | **2015 HB195** | 🟡 likely | ~210 | 5.12 | 67.2 | 2015-04-25 | DECam |
 
@@ -135,7 +137,7 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 
 | Object | Status | Radius (km) | H | a (AU) | Found | By |
 |---|---|--:|--:|--:|---|---|
-| **2025 MB349** | ⚪ watched | ~187 | 5.37 | 48.6 | 2025-06-21 | Rubin Observatory |
+| **2025 MB349** | ⚪ watched | ~189 | 5.34 | 47.8 | 2025-06-21 | Rubin Observatory |
 | **2025 UP145** | ⚪ watched | ~180 | 5.45 | 56.0 | 2025-10-29 | Magellan-Baade Telescope |
 | **2025 MD350** | ⚪ watched | ~169 | 5.59 | 61.3 | 2025-06-21 | Rubin Observatory |
 | **2025 NY190** | ⚪ watched | ~168 | 5.6 | 47.7 | 2025-07-02 | Rubin Observatory |
@@ -154,7 +156,7 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 </div>
 </details>
 
-<sub>25 objects tracked, 18 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 16 Dec 2026.</sub>
+<sub>27 objects tracked, 20 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 19 Dec 2026.</sub>
 <!-- watchlist:end -->
 
 <p align="center">
