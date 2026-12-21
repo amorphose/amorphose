@@ -6,6 +6,11 @@
   <a href="https://aperturecosmology.com/"><img src="assets/badge-path.svg" alt="Choose Your Path"/></a>
   <a href="https://aperturecosmology.com/solar-system/"><img src="assets/badge-sse.svg" alt="Solar System Explorer"/></a>
   <a href="https://aperturecosmology.com/laniakea/"><img src="assets/badge-lfg.svg" alt="Laniakea Field Guide"/></a>
+  <br/>
+  <a href="https://github.com/amorphose/All-Actions-for-GitHub"><img src="assets/badge-aag.svg" alt="All Actions for GitHub"/></a>&nbsp;&nbsp;
+  <img src="assets/aag-also-on.svg" alt="Also on"/>&nbsp;
+  <a href="https://chromewebstore.google.com/detail/all-actions-for-github/aigbhhpmdngbdikaihcdcobejgnlagod"><img src="assets/aag-chrome.svg" alt="Chrome Web Store"/></a>&nbsp;
+  <a href="https://addons.mozilla.org/firefox/addon/all-actions-for-github/"><img src="assets/aag-firefox.svg" alt="Firefox Add-ons"/></a>
 </p>
 
 I build [interactive maps](#-solar-system-explorer) of the universe, the
