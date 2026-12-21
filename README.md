@@ -186,10 +186,12 @@ No patient data is transmitted, stored or logged.
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0d0d10?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-0d0d10?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-0d0d10?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS-0d0d10?style=flat-square&logo=css&logoColor=663399" alt="CSS"/>
   <img src="https://img.shields.io/badge/Python-0d0d10?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/>
+  <img src="https://img.shields.io/badge/Electron-0d0d10?style=flat-square&logo=electron&logoColor=9FEAF9" alt="Electron"/>
   <img src="https://img.shields.io/badge/Cloudflare_Workers-0d0d10?style=flat-square&logo=cloudflareworkers&logoColor=F38020" alt="Cloudflare Workers"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-0d0d10?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"/>
 </p>
