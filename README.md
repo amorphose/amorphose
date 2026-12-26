@@ -130,7 +130,7 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 | **2018 SD29** | 🟡 likely | ~300 | 4.34 | 47.9 | 2018-09-16 | Zwicky Transient Facility |
 | **2025 EA16** | 🟡 likely | ~273 | 4.55 | 40.6 | 2025-03-10 | DECam, Cerro Tololo |
 | **2025 LK15** | 🟡 likely | ~269 | 4.58 | 43.5 | 2025-06-09 | Rubin Observatory |
-| **2025 VN47** | 🟡 likely | ~268 | 4.59 | 58.9 | 2025-11-15 | Rubin Observatory |
+| **2025 VN47** | 🟡 likely | ~266 | 4.6 | 59.0 | 2025-11-15 | Rubin Observatory |
 | **2025 MT387** | 🟡 likely | ~232 | 4.9 | 55.2 | 2025-06-21 | Rubin Observatory |
 | **2025 MZ348** | 🟡 likely | ~223 | 4.99 | 47.8 | 2025-06-30 | Rubin Observatory |
 | **2015 HB195** | 🟡 likely | ~210 | 5.12 | 67.2 | 2015-04-25 | DECam |
@@ -162,7 +162,7 @@ Explorer. Most new finds now come from the Vera C. Rubin Observatory. This is th
 </div>
 </details>
 
-<sub>28 objects tracked, 20 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 24 Dec 2026.</sub>
+<sub>28 objects tracked, 20 of them discovered by Rubin Observatory. ~ marks a size estimated from brightness (H) at albedo 0.09. Last change 26 Dec 2026.</sub>
 <!-- watchlist:end -->
 
 <p align="center">
