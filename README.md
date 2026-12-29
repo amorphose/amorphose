@@ -53,7 +53,7 @@ The portal asks you to **choose your path**:
 
 <a href="https://aperturecosmology.com/solar-system/"><img src="assets/sse-orbits.gif" alt="Solar System Explorer: the inner solar system animating, with Mercury, Venus, Earth and Mars orbiting through the asteroid belt" width="100%"/></a>
 
-An atlas of **2,012 objects** drawn on their real orbits: planets, dwarf planets, natural
+An atlas of **2,019 objects** drawn on their real orbits: planets, dwarf planets, natural
 satellites, near-Earth objects, the asteroid belt, Trojans, centaurs, the Kuiper belt, the
 scattered disc and detached objects, comets and all three known interstellar visitors. The atlas
 keeps itself current: a daily GitHub Actions job parses the IAU's WGSBN Bulletin and swaps
